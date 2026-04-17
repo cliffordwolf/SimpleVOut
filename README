@@ -73,6 +73,11 @@ The following cores can be used to create video streams:
       A video DMA controller. Has a read-only AXI4 master interface to
       access the video memory.
 
+    svo_parallelMem.v
+      A simple interface for hooking up costume stream generators.
+      Outputs the screen coordinates and assembles the rgb color
+      data for the next stage.
+
 See also svo_utils.v for various helpers for combining video streams. The
 svo_pong core is in fact a collection of various cores generating video
 overlays that are combined using the helper modules from svo_utils.v. So
